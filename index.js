@@ -5,8 +5,8 @@ http.createServer((req, res) => res.end("Bot Dang Chay!")).listen(process.env.PO
 
 function createBot() {
   const bot = mineflayer.createBot({
-    host: 'IP_SERVER_CỦA_BẠN', // <-- NHỚ ĐỔI THÀNH IP SERVER CỦA BẠN NHÉ
-    port: 25565,
+    host: 'ANtYSMpss2.aternos.me:43519', // <-- NHỚ ĐỔI THÀNH IP SERVER CỦA BẠN NHÉ
+    port: 43519,
     username: 'BotTreo247',
     version: '1.21.1'
   });
